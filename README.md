@@ -41,7 +41,7 @@ src/
 git clone <repository-url>
 
 2. Masuk ke folder project
-cd react-quiz
+cd react-quiz-app
 
 3. Install dependencies
 npm install
